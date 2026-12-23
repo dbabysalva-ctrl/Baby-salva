@@ -1,0 +1,44 @@
+{
+  "id": "/erp",
+  "name": "Mi negocio · D’Baby Salva",
+  "short_name": "Mi negocio",
+  "description": "Pequeñas prendas, grandes recuerdos. Tienda en línea de ropa y accesorios para bebé.",
+  "lang": "es-PE",
+  "dir": "ltr",
+  "start_url": "/erp",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FDFCFF",
+  "theme_color": "#2F2752",
+  "categories": [
+    "shopping",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

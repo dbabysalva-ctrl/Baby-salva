@@ -1,0 +1,29 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>D’Baby Salva | Ropa y accesorios para bebé en Ventanilla</title>
+<meta name="description" content="Ropa y accesorios para bebé. Elige talla y color, paga con Yape o Plin y recibe por agencia Shalom.">
+<meta property="og:title" content="D’Baby Salva"><meta property="og:description" content="Pequeñas prendas, grandes recuerdos."><meta property="og:type" content="website">
+<meta property="og:image" content="https://page-d-baby-salva.dbabysalva.workers.dev/assets/icon-512.png">
+<link rel="icon" href="assets/favicon.png"><link rel="manifest" href="manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Gloock&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="legal.css"><link rel="stylesheet" href="css/styles.css"></head><body>
+<a class="skip" href="#tienda">Saltar al catálogo</a>
+<header><a href="#" class="brand"><img src="assets/logo.webp" alt="D’Baby Salva" width="48" height="48"></a>
+<button id="menu" aria-expanded="false">Menú</button><nav id="nav"><a href="#tienda">Tienda</a><a href="#historia">La marca</a><button id="acct">Mis pedidos</button></nav>
+<button id="openCart">Bolsa <b id="count">0</b></button></header>
+<main>
+<section class="hero"><div class="copy"><h1>Pequeñas prendas, grandes recuerdos</h1><p>Ropa y accesorios para los primeros meses, elegidos en Ventanilla.</p><a class="btn" href="#tienda">Ver la colección</a></div>
+<div class="stage"><img id="fallback" src="assets/hero/hero-lila-bebe-m.webp" alt="Bebé con prenda lila"><canvas id="scene" aria-hidden="true"></canvas></div></section>
+<section id="historia" class="story"><figure><img src="assets/hero/hero-verde-bebe.webp" alt="Bebé con prenda verde" loading="lazy" width="600" height="700"></figure>
+<ol><li data-c="#cfc8ee"><h2>Elige con calma</h2><p>Cada prenda muestra sus tallas, colores y unidades disponibles.</p></li><li data-c="#cfe8d4"><h2>Paga como prefieras</h2><p>Yape o Plin, subiendo tu comprobante.</p></li><li data-c="#a893c9"><h2>Recoge cerca de ti</h2><p>Enviamos por agencia Shalom a tu ciudad.</p></li></ol></section>
+<section id="tienda"><h2>La colección</h2><div id="cats" class="tags" role="group" aria-label="Categorías"></div>
+<div class="filters"><label>Buscar<input id="q" type="search"></label><label>Talla<select id="size"></select></label><label>Ordenar<select id="sort"><option value="new">Novedades</option><option value="asc">Menor precio</option><option value="desc">Mayor precio</option></select></label></div>
+<div id="grid" aria-live="polite"><p>Cargando prendas…</p></div></section>
+</main>
+<footer><p>D’Baby Salva, Ventanilla</p><a id="wa" href="https://wa.me/51953193750">Escríbenos por WhatsApp</a><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></footer>
+<p id="toast" role="status"></p>
+<dialog id="dlg" aria-label="Detalle"><button class="x" aria-label="Cerrar">✕</button><div id="body"></div></dialog>
+<script src="config.js"></script><script src="consent.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="assets/vendor/gsap.min.js"></script><script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="js/app.js"></script><script src="js/scene.js"></script><script src="pwa.js" defer></script></body></html>
